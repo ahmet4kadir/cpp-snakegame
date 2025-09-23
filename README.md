@@ -76,7 +76,7 @@ If you hit the wall or yourself, the game is over.
 
 &nbsp;  ```bash
 
-&nbsp;  git clone https://github.com/username/snake-game-cpp.git
+&nbsp;  git clone https://github.com/ahmet4kadir/snake-game-cpp.git
 
 &nbsp;  cd snake-game-cpp
 
